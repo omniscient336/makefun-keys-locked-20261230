@@ -3,7 +3,8 @@
 Draft pick: the wager with the spare key under the mat beat the hook and
 shoe-rack templates because it gives the keys a second character, a five
 dollar bet and a Friday deadline, and lands the funny word last.
-Verified locally after a run: 74 characters, one sentence.
+Revision after a local run: kept the line at 74 characters, one sentence,
+and confirmed /output/entry.txt holds exactly that sentence.
 """
 
 import os
